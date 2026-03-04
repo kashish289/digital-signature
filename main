@@ -1,0 +1,70 @@
+doc-signature-app/
+│
+├── client/                     # React Frontend (Vite + Tailwind)
+│   ├── public/
+│   ├── src/
+│   │   ├── api/
+│   │   │   └── axios.js
+│   │   │
+│   │   ├── components/
+│   │   │   ├── Navbar.jsx
+│   │   │   ├── DocumentCard.jsx
+│   │   │   ├── SignaturePad.jsx
+│   │   │   └── ProtectedRoute.jsx
+│   │   │
+│   │   ├── pages/
+│   │   │   ├── Login.jsx
+│   │   │   ├── Register.jsx
+│   │   │   ├── Dashboard.jsx
+│   │   │   ├── DocumentView.jsx
+│   │   │   └── PublicSign.jsx
+│   │   │
+│   │   ├── context/
+│   │   │   └── AuthContext.jsx
+│   │   │
+│   │   ├── App.jsx
+│   │   ├── main.jsx
+│   │   └── index.css
+│   │
+│   ├── tailwind.config.js
+│   ├── postcss.config.js
+│   ├── package.json
+│   └── vite.config.js
+│
+├── server/                     # Node + Express Backend
+│   ├── config/
+│   │   └── db.js
+│   │
+│   ├── controllers/
+│   │   ├── authController.js
+│   │   ├── docController.js
+│   │   ├── signatureController.js
+│   │   └── auditController.js
+│   │
+│   ├── middleware/
+│   │   ├── authMiddleware.js
+│   │   └── auditMiddleware.js
+│   │
+│   ├── models/
+│   │   ├── User.js
+│   │   ├── Document.js
+│   │   ├── Signature.js
+│   │   └── Audit.js
+│   │
+│   ├── routes/
+│   │   ├── authRoutes.js
+│   │   ├── docRoutes.js
+│   │   ├── signatureRoutes.js
+│   │   └── auditRoutes.js
+│   │
+│   ├── uploads/                # Stored PDFs
+│   │
+│   ├── utils/
+│   │   └── generateToken.js
+│   │
+│   ├── .env
+│   ├── package.json
+│   └── server.js
+│
+├── .gitignore
+└── README.md
