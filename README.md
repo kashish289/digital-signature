@@ -1,29 +1,30 @@
-# Document Signature App
+# Signature App
 
-Full stack MERN application for uploading PDFs and adding digital signatures.
+A simple application to draw and store signatures using HTML Canvas and MongoDB.
 
 ## Tech Stack
-- React
+
 - Node.js
 - Express
 - MongoDB
-- PDF-Lib
+- HTML Canvas
 
-## Features
-- User authentication
-- Upload PDF documents
-- Store documents in MongoDB
-- Save signature coordinates
-- Generate signed PDF
+## Installation
 
-## Run Project
+1. Clone the repository
 
-### Backend
-cd backend
+git clone https://github.com/yourusername/signature-app.git
+
+2. Install dependencies
+
 npm install
-npm start
 
-### Frontend
-cd frontend
-npm install
-npm run dev
+3. Run MongoDB locally
+
+4. Start server
+
+node server.js
+
+5. Open in browser
+
+http://localhost:3000
