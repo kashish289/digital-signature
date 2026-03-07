@@ -1,0 +1,13 @@
+{
+  "name": "signature-app",
+  "version": "1.0.0",
+  "description": "Signature storage application",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^8.0.0"
+  }
+}
