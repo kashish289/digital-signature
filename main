@@ -1,5 +1,7 @@
 doc-signature-app
 │
+├── README.md
+│
 ├── backend
 │   ├── package.json
 │   ├── server.js
@@ -20,15 +22,16 @@ doc-signature-app
 └── frontend
     ├── package.json
     ├── index.html
+    │
     └── src
         ├── main.jsx
         ├── App.jsx
         ├── api.js
         │
-        ├── pages
-        │   ├── Login.jsx
-        │   ├── Register.jsx
-        │   └── Dashboard.jsx
+        ├── components
+        │   └── Upload.jsx
         │
-        └── components
-            └── Upload.jsx
+        └── pages
+            ├── Login.jsx
+            ├── Register.jsx
+            └── Dashboard.jsx
