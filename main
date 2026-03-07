@@ -1,37 +1,18 @@
-doc-signature-app
+signature-app
 │
+├── package.json
+├── server.js
+├── .gitignore
 ├── README.md
 │
-├── backend
-│   ├── package.json
-│   ├── server.js
-│   ├── .env.example
-│   │
-│   ├── models
-│   │   ├── User.js
-│   │   ├── Document.js
-│   │   └── Signature.js
-│   │
-│   ├── routes
-│   │   ├── auth.js
-│   │   ├── docs.js
-│   │   └── signatures.js
-│   │
-│   └── uploads
+├── config
+│   └── db.js
 │
-└── frontend
-    ├── package.json
-    ├── index.html
-    │
-    └── src
-        ├── main.jsx
-        ├── App.jsx
-        ├── api.js
-        │
-        ├── components
-        │   └── Upload.jsx
-        │
-        └── pages
-            ├── Login.jsx
-            ├── Register.jsx
-            └── Dashboard.jsx
+├── models
+│   └── Signature.js
+│
+├── routes
+│   └── signatureRoutes.js
+│
+└── public
+    └── index.html
