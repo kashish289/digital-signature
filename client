@@ -26,4 +26,27 @@ import'./env (server)'
 PORT=5000
 MONGO_URI=your_mongodb_connection_string
 JWT_SECRET=supersecretkey
+const express=require("express")
+const mongoose=require("mongoose")
+const cors=require("cors")
+require("dotenv").config()
+
+const authRoutes=require("./routes/auth")
+const docsRoutes=require("./routes/docs")
+const signatureRoutes=require("./routes/signatures")
+
+const app=express()
+
+app.use(cors())
+app.use(express.json())
+app.use("/uploads",express.static("uploads"))
+
+mongoose.connect(process.env.MONGO_URI)
+.then(()=>console.log("MongoDB Connected"))
+
+app.use("/api/auth",authRoutes)
+app.use("/api/docs",docsRoutes)
+app.use("/api/signatures",signatureRoutes)
+
+app.listen(5000,()=>console.log("Server running on port 5000"))
 
